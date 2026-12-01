@@ -21,8 +21,8 @@ body {
 
 .card {
     position: relative;
-    width: 500px;
-    height: 700px;
+    width: 700px;
+    height: 450px;
     border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 20px 35px rgba(0, 4, 24, 0.6);
