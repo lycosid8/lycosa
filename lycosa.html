@@ -24,7 +24,7 @@
 
 <div class="musik">
     <div class="playlist">
-<audio controls="" id="audio" preload="auto"></audio>
+<audio id="musicplayer" controls preload="auto"></audio>
         <button onclick="changeAudio(0)">The Prodigy - Out of Space</button>
         <button onclick="changeAudio(1)">Technosis - Confusion</button>
         <button onclick="changeAudio(2)">Kraftwerk - Computer Love</button>
@@ -36,20 +36,19 @@
     </div>
     </div>
 
-<script>
+    <script>
 const audioFiles = [
-    ".../data/mus/outofspace.opus",
-    ".../data/mus/confusion.opus",
-    ".../data/mus/computerlove.opus",
-    ".../data/mus/ravekick.opus",
-    ".../data/mus/lollipop.opus",
-    ".../data/mus/fuckmycomputer.opus",
-    ".../data/mus/ureverything.opus",
-];
-
+    "/data/mus/outofspace.opus",
+    "/data/mus/confusion.opus",
+    "/data/mus/computerlove.opus",
+    "/data/mus/ravekick.opus",
+    "/data/mus/lollipop.opus",
+    "/data/mus/fuckmycomputer.opus",
+    "/data/mus/ureverything.opus",
+    ];
 
 let currentAudioIndex = 0;
-const audioElement = document.getElementById('audio');
+const audioElement = document.getElementById('musicplayer');
 
 function changeAudio(audioURL) {
     audioElement.src = audioURL;
@@ -71,6 +70,7 @@ audioElement.addEventListener('ended', function() {
     changeAudio(nextAudioURL);
 });
 </script>
+
 	</div>
 </div>
 </body>
