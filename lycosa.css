@@ -25,10 +25,7 @@ html {
 
 }
 
-@font-face {
-  font-family: "ModernDOS9x16";
-  src: url("data\font\modernDOS9x16.ttf");
-}
+
 
 .desc{
   font-size: 36.8px;
@@ -127,4 +124,9 @@ position: absolute;
   width: 435px;
   height: 571px;
   z-index: 6;
+}
+
+@font-face {
+  font-family: "ModernDOS9x16";
+  src: url("data/font/ModernDOS9x16.ttf") format("truetype");
 }
