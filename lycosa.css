@@ -25,7 +25,49 @@ html {
 
 }
 
+.playlist {
+  border-style: solid;
+  border-width: 6px;
+  border-color: rgb(0, 193, 255);
+  border-radius: 6px;
+  background-color: rgb(53, 50, 117);
+  box-shadow: -14px 14px 0px 0px rgba(0, 0, 0, 0.25);
+  position: absolute;
+  left: 75px;
+  top: 1920px;
+  text-align: left;
+  width: 400px;
+  height: 510px;
+  z-index: 5;
+  
+}
 
+
+#audio {
+
+	position:relative;
+	background:#99ff2d;
+  background-color:rgb(0, 193, 255);
+	width:356px;
+  margin-left: 15px;
+	padding:5px;
+	margin-top:13px;
+	z-index:5;
+}
+
+.playlist button {
+  all: unset;
+  text-decoration: none;  
+  background-color: none;
+  text-align: left;
+  margin-left: 15px;
+  margin-top: -2px;
+  font-size: 20px;
+  font-family: "JetBrains Mono";
+  color: rgb(255, 255, 255);
+  line-height: 3.2;
+  transform: scale(1, 1.4);
+}
 
 .desc{
   font-size: 36.8px;
