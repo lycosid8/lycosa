@@ -26,13 +26,13 @@ html {
 }
 
 @font-face {
-  font-family: "Modern DOS 9x16";
-  src: url("data\font\modernDOS9x16.ttf") format("truetype");
+  font-family: "ModernDOS9x16";
+  src: url("data\font\modernDOS9x16.ttf");
 }
 
 .desc{
   font-size: 36.8px;
-  font-family: "Modern DOS 9x16";
+  font-family: "ModernDOS9x16";
   width: 100%;
   color: #FFFFFF;
   text-align: left;
