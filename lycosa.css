@@ -27,7 +27,7 @@ html {
 
 @font-face {
   font-family: "Modern DOS 9x16";
-  src: url("data/font/modern-dos-9x16.ttf") format("truetype");
+  src: url("data\font\modernDOS9x16.ttf") format("truetype");
 }
 
 .desc{
