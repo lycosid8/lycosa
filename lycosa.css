@@ -61,7 +61,7 @@ html {
   margin-left: 15px;
   margin-top: -2px;
   font-size: 20px;
-  font-family: "JetBrains Mono";
+  font-family: "JetBrains Mono", monospace;
   color: rgb(255, 255, 255);
   line-height: 3.2;
   transform: scale(1, 1.4);
