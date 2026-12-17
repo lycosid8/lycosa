@@ -22,9 +22,8 @@
     <div class="card" alt="FURRY ID | NAME: LYCOSA Z. | PREFERENCES: LYCOSA/LALA | PRONOUNS: SHE/ANY | DATE OF BIRTH: 11/02/20XX | LOCATION: SEATTLE, WA | SPECIES: A. LYCOSIDAE | OCCUPATION: STUDENT | HOBBY: WEB DEVELOPMENT, SYNTHS, ART, GAMING"></div>
     <div class="bloip"></div>
 
-<div class="musik">
     <div class="playlist">
-<audio id="musicplayer" controls preload="auto"></audio>
+<audio id="musicplayer" controls autoplay></audio>
         <button onclick="changeAudio(0)">The Prodigy - Out of Space</button>
         <button onclick="changeAudio(1)">Technosis - Confusion</button>
         <button onclick="changeAudio(2)">Kraftwerk - Computer Love</button>
@@ -34,35 +33,28 @@
         <button onclick="changeAudio(6)">Helix - U R Everything</button>
         
     </div>
-    </div>
 
     <script>
 const audioFiles = [
-    "/data/mus/outofspace.opus",
-    "/data/mus/confusion.opus",
-    "/data/mus/computerlove.opus",
-    "/data/mus/ravekick.opus",
-    "/data/mus/lollipop.opus",
-    "/data/mus/fuckmycomputer.opus",
-    "/data/mus/ureverything.opus",
+    "/data/mus/outofspace.mp3",
+    "/data/mus/confusion.mp3",
+    "/data/mus/computerlove.mp3",
+    "/data/mus/ravekick.mp3",
+    "/data/mus/lollipop.mp3",
+    "/data/mus/fuckmycomputer.mp3",
+    "/data/mus/ureverything.mp3",
     ];
 
 let currentAudioIndex = 0;
 const audioElement = document.getElementById('musicplayer');
 
 function changeAudio(audioURL) {
-    audioElement.src = audioURL;
+    audioElement.src = audioFiles[audioURL];
     audioElement.load();
     audioElement.play();
 }
 
-document.querySelectorAll('button').forEach(function(button, index) {
-    button.addEventListener('click', function() {
-        currentAudioIndex = index;
-        const audioURL = audioFiles[currentAudioIndex];
-        changeAudio(audioURL);
-    });
-});
+
 
 audioElement.addEventListener('ended', function() {
     currentAudioIndex = (currentAudioIndex + 1) % audioFiles.length;
