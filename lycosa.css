@@ -140,6 +140,20 @@ html {
   z-index: 9;
 }
 
+.calpico {
+  background-image: url("data/image/calpico.png");
+  position: absolute;
+  left: 640px;
+  top: 2660px;
+  width: 196px;
+  height: 340px;
+  z-index: 4;
+  filter: drop-shadow(-10px 10px 0px rgba(0, 0, 0, 0.25));
+
+}
+
+
+
 
 .lycosadoll{
     background-image: url("data/image/cute/lycosadoll.png");
